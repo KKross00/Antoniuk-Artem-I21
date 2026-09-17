@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Реєстрація на спортивний захід</title>
+</head>
+<body>
+  <h2>Форма реєстрації учасника</h2>
+  <form>
+    <!-- Ім'я -->
+    <label for="fname">Ім'я:</label>
+    <input type="text" id="fname" name="fname" required><br><br>
+
+    <!-- Прізвище -->
+    <label for="lname">Прізвище:</label>
+    <input type="text" id="lname" name="lname" required><br><br>
+
+    <!-- Електронна пошта -->
+    <label for="email">Електронна пошта:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <!-- Телефон -->
+    <label for="phone">Номер телефону:</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="Напр. 0981234567"><br><br>
+
+    <!-- Вік -->
+    <label for="age">Вік:</label>
+    <input type="number" id="age" name="age" min="12" max="80" required><br><br>
+
+    <!-- Дата участі -->
+    <label for="date">Дата участі:</label>
+    <input type="date" id="date" name="date" required><br><br>
+
+    <!-- Дистанція -->
+    <p>Оберіть дистанцію:</p>
+    <input type="radio" id="dist2" name="distance" value="2 км" required>
+    <label for="dist2">2 км</label><br>
+    <input type="radio" id="dist5" name="distance" value="5 км">
+    <label for="dist5">5 км</label><br>
+    <input type="radio" id="dist10" name="distance" value="10 км">
+    <label for="dist10">10 км</label><br><br>
+
+    <!-- Додаткові можливості -->
+    <p>Додаткові можливості:</p>
+    <input type="checkbox" id="shirt" name="options" value="Футболка">
+    <label for="shirt">Отримати футболку</label><br>
+    <input type="checkbox" id="medal" name="options" value="Медаль">
+    <label for="medal">Отримати медаль</label><br>
+    <input type="checkbox" id="news" name="options" value="Новини">
+    <label for="news">Отримувати новини</label><br>
+    <input type="checkbox" id="rating" name="options" value="Рейтинг">
+    <label for="rating">Додати результати до рейтингу</label><br><br>
+
+    <!-- Категорія -->
+    <label for="category">Категорія учасника:</label>
+    <select id="category" name="category">
+      <option value="Учень">Учень</option>
+      <option value="Студент">Студент</option>
+      <option value="Дорослий">Дорослий</option>
+      <option value="Інша">Інша категорія</option>
+    </select><br><br>
+
+    <!-- Додаткова інформація -->
+    <label for="info">Додаткова інформація для організаторів:</label><br>
+    <textarea id="info" name="info" maxlength="250" rows="4" cols="40"></textarea><br><br>
+
+    <!-- Кнопки -->
+    <input type="submit" value="Відправити">
+    <input type="reset" value="Очистити">
+  </form>
+</body>
+</html>
+
