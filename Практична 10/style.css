@@ -1,0 +1,91 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f4f4;
+}
+
+header{
+background:#3498db;
+padding:20px;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav{
+display:flex;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+.products{
+max-width:1200px;
+margin:20px auto;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 10px #ccc;
+}
+
+.card img{
+max-width:100%;
+height:auto;
+}
+
+button{
+background:#3498db;
+color:white;
+border:none;
+padding:10px;
+margin-top:10px;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* Планшет */
+@media (max-width:900px){
+
+.products{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+/* Телефон */
+@media (max-width:600px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+flex-direction:column;
+align-items:center;
+}
+
+.products{
+grid-template-columns:1fr;
+}
+
+h1{
+font-size:1.5rem;
+}
+
+}
